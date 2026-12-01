@@ -10,7 +10,7 @@
     "test:browser": "node --test tests/browser/console.mjs"
   },
   "devDependencies": {
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "playwright": "1.64.0"
   }
 }
